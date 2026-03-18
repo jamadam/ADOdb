@@ -717,7 +717,7 @@ class ADODB_pdo extends ADOConnection {
 	 */
 	private function containsQuestionMarkPlaceholder($sql)
 	{
-		$pattern = '/(.\?(:?.|$))/';
+		$pattern = '/(.\?(?:.|$)?)/';
 		if (preg_match_all($pattern, $sql, $matches, PREG_SET_ORDER)) {
 			foreach ($matches as $match) {
 				if ($match[1] !== '`?`' && strpos($match[1], '??') === false) {

@@ -55,6 +55,7 @@ class PdoDriverTest extends TestCase
             [true, 'SELECT * FROM employees WHERE emp_no = ?;'],
             [true, 'SELECT * FROM employees WHERE emp_no = ?'],
             [true, 'SELECT * FROM employees WHERE emp_no=?'],
+            [true, "SELECT * FROM employees WHERE emp_no=?\nORDER BY emp_no"],
             [true, 'SELECT * FROM employees WHERE emp_no>?'],
             [true, 'SELECT * FROM employees WHERE emp_no<?'],
             [true, 'SELECT * FROM employees WHERE emp_no>=?'],
